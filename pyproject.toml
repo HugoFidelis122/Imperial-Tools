@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "imperial-osint-tools"
+version = "3.0.0"
+description = "Imperial OSINT Tools by HugoFid3lis"
+requires-python = ">=3.10"
+dependencies = ["rich>=13.7,<15"]
+
+[project.scripts]
+imperial = "imperial.main:main"
+
+[tool.setuptools]
+packages = ["imperial", "imperial.tools", "imperial.tools.file_detected_by_antivirus"]
+
+[tool.setuptools.package-data]
+"imperial.tools.file_detected_by_antivirus" = ["payload.zip"]

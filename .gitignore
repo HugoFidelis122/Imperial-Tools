@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+*.py[cod]
+reports/
+imperial/tools/file_detected_by_antivirus/VirusBuilderOptions.py
+1-Output/DoxCreate/*.txt
+1-Output/PhishingAttack/*.html
+1-Output/VirusBuilder/*
+!1-Output/DoxCreate/DoxCreate.txt
+!1-Output/PhishingAttack/PhishingAttack.txt
+!1-Output/VirusBuilder/VirusBuilder.txt

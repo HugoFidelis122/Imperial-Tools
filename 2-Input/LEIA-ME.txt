@@ -1,0 +1,12 @@
+Entradas do Imperial OSINT Tools
+================================
+
+Headers/UserAgent.txt
+  Um User-Agent por linha. Usado pelos scanners.
+
+TokenDisc/TokenDisc.txt
+  Um token Discord por linha. Usado pelos módulos Discord.
+
+WorldList/
+  Wordlists .txt para os módulos de quebra de senha.
+  common-passwords.txt é apenas um ponto de partida.
